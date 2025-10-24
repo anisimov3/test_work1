@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+        <title>Test Work 1</title>
+        <meta name="description" content='Test description' />
+        <meta name="keywords" content='test, work' />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <div class="container">
+                <div class="header__content">
+                    <div class="header__text">
+                        <h1>Заголовок h1</h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="header__image">
+                <img src="images/header-bg.png" alt="">
+            </div>
+        </header>
+        <main class="main">
+            <div class="container">
+                <section class="form-section">
+                    <h2>Заголовок h2</h2>
+                    <form class="form">
+                        <div class="form-group range-group">
+                            <label class="form-label">Выберите диапазон</label>
+                            <div class="range-inputs">
+                                <input type="number" class="form-input range-input" placeholder="от 0" name="range-min-input" min="0" max="150" value="0">
+                                <input type="number" class="form-input range-input" placeholder="до 150" name="range-max-input" min="0" max="150" value="150">
+                            </div>
+                            <div class="range-slider">
+                                <div class="range-track"></div>
+                                <input type="range" class="range-slider-input range-min" min="0" max="150" value="0" name="range-min">
+                                <input type="range" class="range-slider-input range-max" min="0" max="150" value="150" name="range-max">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Выберите select</label>
+                                <select class="form-select" name="selectTemplate">
+                                    <option value="" disabled selected hidden>Option</option>
+                                    <option value="vite">Vite</option>
+                                    <option value="webpack">Webpack</option>
+                                    <option value="gulp">Gulp</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Выберите radio</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="language" value="javascript">
+                                        <span class="radio-text">JavaScript</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="language" value="php">
+                                        <span class="radio-text">PHP</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="language" value="csharp">
+                                        <span class="radio-text">C#</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Введите ФИО</label>
+                                <input type="text" class="form-input" placeholder="Иванов Валентин Петрович" name="fio">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Введите возраст в цифрах</label>
+                                <input type="number" class="form-input" placeholder="57" name="age">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="required-checkbox">
+                                    <span class="checkbox-text">Обязательный checkbox</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox">
+                                    <span class="checkbox-text">Необязательный checkbox</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Отправить</button>
+                        
+                        <div id="error-message" class="error-message" style="display: none;">
+                            <div class="error-content">
+                                <span class="error-icon">⚠</span>
+                                <span class="error-text"></span>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="block-section">
+                    <h3>Заголовок h3</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="copyright">© Анисимов Кирилл Валерьевич, 1991 - <span id="current-year">2024</span></div>
+            </div>
+        </footer>
+        
+        <!-- Модальное окно -->
+        <div id="modal" class="modal" style="display: none;">
+            <div class="modal__overlay"></div>
+            <div class="modal__content">
+                <button class="modal__close" type="button">&times;</button>
+                <h3 class="modal__title">Результат отправки:</h3>
+                <div class="modal__data" id="modal-data">
+                    <!-- Данные формы будут вставлены сюда -->
+                </div>
+            </div>
+        </div>
+        
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
